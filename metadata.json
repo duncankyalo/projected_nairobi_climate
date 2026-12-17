@@ -1,0 +1,8 @@
+{
+  "name": "Nairobi Climate Notebook",
+  "description": "Systematic quarterly climate analysis, kurtosis outlier filtering, Bayesian and VAR modeling, Fourier decomposition, Taylor error evaluation, and projections through 2060 for Nairobi weather data (2009–2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
